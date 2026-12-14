@@ -27,6 +27,7 @@ Add a line to `episodes.js` with the YouTube video ID, title and description.
     printed flyers and social posts shared with Whyalla audiences, and in the
     Explanatory Statement.
   - Interviews are in person in Whyalla or by video call (not phone).
+  - The page does not link to the Ethics page. If both are published later, links can be added back.
 - `_saved/ethics/`: ethics information page (MUHREC Project ID 49310).
   Private artifact copy: "Whyalla Ethics Page".
 
