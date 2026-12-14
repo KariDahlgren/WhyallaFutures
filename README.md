@@ -21,6 +21,12 @@ Add a line to `episodes.js` with the YouTube video ID, title and description.
 ## Saved pages
 - `_saved/get-involved/`: participant recruitment page, to restore once ethics
   approval covers recruitment. Private artifact copy: "Whyalla Get Involved".
+  Decisions for this page:
+  - People get in touch by email only (no registration or Qualtrics form).
+  - Do not mention the voucher on the website. The $50 voucher is only on the
+    printed flyers and social posts shared with Whyalla audiences, and in the
+    Explanatory Statement.
+  - Interviews are in person in Whyalla or by video call (not phone).
 - `_saved/ethics/`: ethics information page (MUHREC Project ID 49310).
   Private artifact copy: "Whyalla Ethics Page".
 

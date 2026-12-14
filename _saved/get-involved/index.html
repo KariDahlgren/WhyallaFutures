@@ -23,6 +23,14 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/tokens.css">
 <link rel="stylesheet" href="/whyalla.css">
+<style>
+.email-card p { margin: 0 0 12px; font: var(--type-body); color: var(--text-body); }
+.email-card .email-big { margin: 4px 0 20px; font: 700 clamp(20px, 2.4vw, 26px)/1.2 var(--font-body); overflow-wrap: anywhere; }
+.email-card .email-big a { color: var(--oxide-600); }
+.email-card ul { margin: 0 0 24px; padding-left: 20px; font: var(--type-body); color: var(--text-body); }
+.email-card li { margin-bottom: 6px; }
+.email-card .note { margin: 16px 0 0; font: var(--type-small); color: var(--text-muted); }
+</style>
 </head>
 <body>
 
@@ -30,9 +38,8 @@
   <div class="wrap in">
     <a class="brand" href="/"><b>WHYALLA FUTURES</b><span class="lbl">Research · SA</span></a>
     <nav aria-label="Sections">
-      <a href="/#questions">Questions</a><a href="/#voices">Podcast</a><a href="/get-involved/" aria-current="page">Get involved</a><a href="/#outputs">Plans</a>
+      <a href="/#questions">About the Research</a><a href="/#outputs">Project Outputs</a><a href="/#researcher">Contact</a>
     </nav>
-    <a class="btn btn-primary btn-sm" href="/get-involved/">Get involved</a>
   </div>
 </header>
 
@@ -44,35 +51,36 @@
       <p>If you live in Whyalla, work here, grew up here or have left and still care about the city, we'd like to hear from you. Taking part is voluntary, and you can stop at any time.</p>
     </div>
     <div class="ways">
-      <div class="way"><span class="n">01</span><h3>Talk with us</h3><p>A conversational interview, about an hour, at a time and place that suits you.</p></div>
+      <div class="way"><span class="n">01</span><h3>Talk with us</h3><p>A conversational interview of about an hour, in person in Whyalla or online by video call, at a time that suits you.</p></div>
       <div class="way"><span class="n">02</span><h3>Join a workshop</h3><p>A group session imagining what the city could be and what it needs.</p></div>
       <div class="way"><span class="n">03</span><h3>Explore working together</h3><p>Got an idea, a project or a question the research could help with? We're open to a chat about ways we might support it.</p></div>
       <div class="way"><span class="n">04</span><h3>Stay in the loop</h3><p>Be notified when research outputs are available, from new episodes to the final report.</p></div>
     </div>
     <div class="inv-grid">
-      <!-- When the Qualtrics form is ready, put its link in QUALTRICS_URL in /whyalla.js.
-           The form below is then replaced by the Qualtrics form. Until then it opens
-           an email to the researcher, so nothing is stored on a third-party service. -->
-      <form class="form" id="eoi" data-email="kari.dahlgren@monash.edu" novalidate>
-        <h3 class="prompt">Register your interest</h3>
-        <div class="row2">
-          <div class="field"><label class="lbl" for="eName">Name</label><input id="eName" name="name" autocomplete="name" required></div>
-          <div class="field"><label class="lbl" for="eContact">Email or phone</label><input id="eContact" name="contact" autocomplete="email" required></div>
-        </div>
-        <div class="field"><label class="lbl" for="eWay">I'd like to</label><select id="eWay" name="way"><option>Take part in a conversational interview</option><option>Join a workshop</option><option>Explore working together</option><option>Be notified when outputs are available</option><option>Not sure yet, tell me more</option></select></div>
-        <div class="field"><label class="lbl" for="eMsg">Anything you'd like us to know (optional)</label><textarea id="eMsg" name="message"></textarea></div>
-        <button class="btn btn-primary" type="submit">Send <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
-        <p class="lbl form-status" id="eoiStatus" role="status" aria-live="polite"></p>
-        <p class="note">Registering doesn't sign you up to anything. We'll send you the Explanatory Statement and you can decide from there.</p>
-      </form>
+      <!-- People get in touch by email (no form). Keep the voucher off this page: it is only mentioned
+           on printed flyers shared in Whyalla and in the Explanatory Statement. -->
+      <div class="form email-card">
+        <h3 class="prompt">Get in touch</h3>
+        <p>To take part, or to find out more, email Dr Kari Dahlgren:</p>
+        <p class="email-big"><a href="mailto:kari.dahlgren@monash.edu?subject=Whyalla%20Futures%20Research">kari.dahlgren@monash.edu</a></p>
+        <p>In your email, please include:</p>
+        <ul>
+          <li>your name</li>
+          <li>your connection to Whyalla</li>
+          <li>what you're interested in: an interview, a workshop, working together, or hearing about results</li>
+          <li>for an interview, whether you'd prefer to meet in person or by video call</li>
+        </ul>
+        <a class="btn btn-primary" href="mailto:kari.dahlgren@monash.edu?subject=Whyalla%20Futures%20Research">Email Kari <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <p class="note">Getting in touch doesn't sign you up to anything. We'll send you the Explanatory Statement and you can decide from there.</p>
+      </div>
       <div class="docs">
-        <div class="doc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><div><h4>Ethics approval</h4><p>This project has been approved by the Monash University Human Research Ethics Committee.</p><span class="lbl muted">Project ID: 49310</span><br><a href="/ethics/" class="lbl more">Learn more about ethics &amp; consent →</a></div></div>
+        <div class="doc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><div><h4>Ethics approval</h4><p>This project has been approved by the Monash University Human Research Ethics Committee.</p><span class="lbl muted">Project ID: 49310</span><br><a href="/ethics/" class="lbl more">Read about the ethics of this research →</a></div></div>
         <!-- To add a PDF: put it in /documents/ and replace the [PDF to be added] line with
              <a class="lbl more" href="/documents/explanatory-statement.pdf">Download PDF →</a> -->
         <div class="doc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><div><h4>Explanatory Statement</h4><p>What the research involves, how your information is used and stored, and your rights as a participant.</p><span class="lbl muted">[PDF to be added]</span></div></div>
         <div class="doc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></svg><div><h4>Consent form</h4><p>Signed before an interview, workshop or recording.</p><span class="lbl muted">[PDF to be added]</span></div></div>
         <div class="doc contact"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><div><h4>Contact the researcher</h4><p>Dr Kari Dahlgren, Senior Lecturer in Anthropology, Monash University</p><span class="lbl"><a href="mailto:kari.dahlgren@monash.edu">kari.dahlgren@monash.edu</a></span></div></div>
-        <p class="small" style="margin:16px 0 0">If you have a concern or complaint about how this research is being conducted, contact the Monash University Human Research Ethics Committee, quoting the project ID: [MUHREC contact details]. <a href="/ethics/">Read full ethics &amp; consent information</a>.</p>
+        <p class="small" style="margin:16px 0 0">If you have a concern or complaint about how this research is being conducted, contact the Executive Officer, Monash University Human Research Ethics Committee (MUHREC), on +61 3 9905 2052 or <a href="mailto:muhrec@monash.edu">muhrec@monash.edu</a>, quoting Project ID 49310. <a href="/ethics/">Read about the ethics of this research</a>.</p>
       </div>
     </div>
   </div>
@@ -84,16 +92,20 @@
   <div class="wrap">
     <div class="ack">
       <span class="lbl">Acknowledgement of Country</span>
-      <p>This research takes place on Barngarla Country. We acknowledge the Barngarla people as the Traditional Owners of the lands and waters of Whyalla, and pay our respects to Elders past and present.</p>
+      <div class="ack-text">
+        <p>This research takes place on Barngarla Country. We acknowledge the Barngarla people as the Traditional Owners of the lands and waters of Whyalla, and pay our respects to Elders past and present.</p>
+        <p>Monash University recognises that its Australian campuses are located on the unceded lands of the people of the Kulin Nations, and pays its respects to their Elders, past and present.</p>
+      </div>
     </div>
     <div class="fcols">
       <div><div class="word">WHYALLA FUTURES RESEARCH</div><div class="lbl">Monash University · Hydrogen Hub Futures</div></div>
-      <div class="span2"><h5 class="lbl">Funding acknowledgement</h5><p>Funding from the Australian Research Council Hydrogen Hub Futures Project, DE250100024.</p></div>
-      <div><h5 class="lbl">Contact</h5><a href="mailto:kari.dahlgren@monash.edu">kari.dahlgren@monash.edu</a><a href="/ethics/">Ethics &amp; consent</a><a href="https://karidahlgren.org/">Kari Dahlgren</a></div>
+      <div><h5 class="lbl">Funding acknowledgement</h5><p>Funding from the Australian Research Council Hydrogen Hub Futures Project, DE250100024.</p></div>
+      <div><h5 class="lbl">Ethics approval</h5><p>This research has been approved by the Monash University Human Research Ethics Committee (MUHREC), Project ID 49310.</p></div>
+      <div><h5 class="lbl">Contact</h5><a href="mailto:kari.dahlgren@monash.edu">kari.dahlgren@monash.edu</a><a href="https://karidahlgren.org/">Kari Dahlgren</a></div>
     </div>
+    <p class="ai-note">AI statement: This website was designed and built with assistance from Claude (Anthropic). All research content, text and images were provided and reviewed by Kari Dahlgren.</p>
   </div>
 </footer>
 
-<script src="/whyalla.js"></script>
 </body>
 </html>
